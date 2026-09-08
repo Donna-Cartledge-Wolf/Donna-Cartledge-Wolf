@@ -8,7 +8,7 @@
 
 I develop practical scientific data-analysis and automation tools for laboratory and assay workflows, with particular focus on immunoassays, ELISA, ELISpot, assay QC, Python, and reproducible scientific decision support.
 
-## 🐺 Wolf Analytics
+## Wolf Analytics
 
 **Scientific Data Analysis & Automation**
 
@@ -16,12 +16,12 @@ Wolf Analytics is my independent scientific analytics and automation portfolio, 
 
 ### Featured Projects
 
-#### 🧪 ELISA Immunoassay Data Analytics
+#### ELISA Immunoassay Data Analytics
 Python-based analysis of synthetic 96-well ELISA data incorporating 4PL curve fitting, assay QC, visualization, precision, recovery, dilution correction, and scientific data interpretation.
 
 ➡️ [View the ELISA project](https://github.com/Donna-Cartledge-Wolf/elisa-immunoassay-data-analytics)
 
-#### 🔬 Wolf ELISpot Analyzer
+#### Wolf ELISpot Analyzer
 Automated Python/OpenCV analysis of 96-well ELISpot plate images with plate and well detection, spot quantitation, QC metrics, heatmaps, batch processing, and synthetic ground-truth validation.
 
 ➡️ [View the ELISpot project](https://github.com/Donna-Cartledge-Wolf/wolf-elispot-analyzer)
