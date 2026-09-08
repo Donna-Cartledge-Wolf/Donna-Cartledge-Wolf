@@ -32,8 +32,8 @@ Automated Python/OpenCV analysis of 96-well ELISpot plate images with plate and 
 
 ## Connect
 
-- [LinkedIn](YOUR_LINKEDIN_URL)
-- [Tableau Public](YOUR_TABLEAU_URL)
+- [LinkedIn](https://www.linkedin.com/in/donna-cartledge-wolf-phd-46057058/)
+- [Tableau Public](https://public.tableau.com/app/profile/donna.cartledge.wolf/vizzes)
 
 ---
 
