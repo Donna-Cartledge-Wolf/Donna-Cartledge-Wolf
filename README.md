@@ -30,6 +30,11 @@ Automated Python/OpenCV analysis of 96-well ELISpot plate images with plate and 
 
 **Immunoassays · ELISA · ELISpot · Assay QC · Python · Scientific Data Analysis · Automation · Data Visualization · Reproducible Analysis**
 
+## Connect
+
+- [LinkedIn](YOUR_LINKEDIN_URL)
+- [Tableau Public](YOUR_TABLEAU_URL)
+
 ---
 
 *Portfolio projects use synthetic data and contain no client, employer, proprietary, confidential, patient, or unpublished experimental data.*
