@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Wolf_Analytics_Logo.png" alt="Wolf Scientific Data Analysis & Automation" width="420">
+  <img src="Wolf_Analytics_Logo.png" alt="Wolf Scientific Data Analysis & Automation" width="350">
 </p>
 
 # Donna Cartledge Wolf, PhD
