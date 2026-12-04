@@ -1,26 +1,64 @@
 <p align="center">
-  <img src="Wolf_Analytics_Logo.png" alt="Wolf Scientific Data Analysis & Automation" width="350">
+  <img src="Wolf_Analytics_Logo_LinkedIn_GitHub.png" alt="Wolf Scientific Data Analysis & Automation" width="350">
 </p>
 
 # Donna Cartledge Wolf, PhD
 
-**Cell & Molecular Biologist | Scientific Data Analytics & Automation**
+**Cell & Molecular Biologist | Scientific & Business Data Analytics | Quality Management**
 
 I am a cell and molecular biologist with more than 13 years of scientific leadership experience spanning laboratory operations, assay development, analytical quality control, and scientific data interpretation.
 
-My work combines extensive laboratory experience with Python-based scientific analytics, automation, and data visualization.
+My work combines extensive scientific and operational experience with SQL Server, T-SQL, Python, Tableau, data automation, and business intelligence.
 
-I develop practical computational tools for scientific and quality systems applications, emphasizing reproducibility, independent verification, data integrity, and risk-based decision support.
+I develop practical analytical tools for scientific, business, operational, and quality management applications, emphasizing reproducibility, independent verification, data integrity, continuous improvement, and risk-based decision support.
 
 ## Wolf Analytics
 
-**Scientific Data Analysis & Automation**
+**Scientific & Business Data Analytics and Automation**
 
-Wolf Analytics is my independent scientific analytics and automation portfolio, focused on applying computational methods to practical challenges in molecular biology, laboratory operations, assay quality control, and quality management systems.
+Wolf Analytics is my independent scientific and business data analytics initiative, focused on applying computational methods, database technologies, and interactive visualization to practical scientific and operational challenges.
 
-My projects use synthetic data to demonstrate practical scientific analyses, with an emphasis on accurate calculations, reproducible results, and independent verification.
+Areas of focus include laboratory operations, immunoassay analytics, bioinformatics, quality management systems, procurement, supplier performance, business intelligence, and continuous improvement.
+
+My projects use synthetic (mock) data to demonstrate practical analytical applications, with an emphasis on accurate calculations, reproducibility, data integrity, and actionable insights.
 
 ## Featured Projects
+
+### Procurement & Supplier Performance Analytics
+
+**SQL Server | T-SQL | Python | Tableau | Business Intelligence | Supplier Quality**
+
+An end-to-end business intelligence project demonstrating the integration of relational database design, SQL programming, Python-based data validation, and interactive Tableau dashboards to support procurement, supplier oversight, and operational decision-making.
+
+**Technical and analytical capabilities include:**
+
+- Relational SQL Server database construction and data integrity controls.
+- Analysis of 1,200 synthetic purchase orders across eight fictional veterinary suppliers, representing $5.04 million in received goods value.
+- Supplier scorecards and service-level agreement (SLA) monitoring.
+- Procurement and fulfillment performance analysis.
+- Supplier risk assessment and operational backlog monitoring.
+- Pareto analysis and continuous improvement.
+- Executive KPI reconciliation and independent analytical verification.
+- Python-based SQL extraction and reference data validation.
+- SQL Server database backup verification and SHA-256 integrity comparison.
+- Four interactive Tableau dashboards supporting executive and operational decision-making.
+
+**Quality assurance and reproducibility:**
+
+- Agreement across 12,144 field values following normalization.
+- Twelve documented SQL scripts and a Python extraction and validation program.
+- Technical documentation, data dictionary, analytical methodology, and validation report.
+- Formal GitHub version control and v1.0.0 release.
+
+**Version 1.0.0 officially released December 4, 2026.**
+
+All supplier names and transaction records are synthetic. Findings demonstrate analytical and decision-support capabilities rather than actual supplier performance.
+
+➡️ [View the Procurement & Supplier Performance Analytics project](https://github.com/Donna-Cartledge-Wolf/Wolf-Analytics-Procurement-Supplier-Performance)
+
+📊 [Explore the four interactive Tableau dashboards](https://public.tableau.com/app/profile/donna.cartledge.wolf/viz/WolfAnalyticsProcurementSupplierPerformanceAnalytics/01-ExecutiveOverview)
+
+---
 
 ### NGS Sequencing Quality Control and Bioinformatics
 
@@ -78,20 +116,34 @@ The project demonstrates image-based analytical automation and quantitative assa
 
 ➡️ [View the ELISpot project](https://github.com/Donna-Cartledge-Wolf/wolf-elispot-analyzer)
 
-## Scientific and Technical Focus
+## Scientific, Business and Technical Capabilities
 
-**Molecular Biology · Scientific Data Analysis · NGS Bioinformatics Education · Sequence Alignment · Quality Systems Analytics · QMS · CAPA · Root Cause Analysis · Risk Prioritization · Immunoassays · ELISA · ELISpot · Analytical QC · Python · Automation · Data Visualization · Reproducible Analysis**
+**Programming and Database Technologies:**  
+Python · SQL Server · T-SQL · Relational Database Design · OpenCV · Automation · GitHub
+
+**Business Intelligence and Operational Analytics:**  
+Tableau · Data Visualization · Executive Dashboards · KPI Development · Procurement Analytics · Supplier Performance · SLA Monitoring · Operational Risk Assessment
+
+**Quality Management and Continuous Improvement:**  
+QMS · CAPA · Change Management · Root Cause Analysis · Pareto Analysis · Six Sigma · Risk Prioritization · Data Integrity · Analytical Verification
+
+**Scientific and Bioinformatics Applications:**  
+Cell and Molecular Biology · Immunoassays · ELISA · ELISpot · NGS Bioinformatics · FASTQ Analysis · Sequence Alignment · Analytical QC · Quantitative Image Analysis
 
 ## Analytical Quality and Verification
 
 Across Wolf Analytics projects, particular emphasis is placed on:
 
 - Reproducible analytical methods and transparent calculations.
-- Independent verification of selected computational results.
-- Scientific quality-control principles.
+- Independent verification of computational results.
+- Source data validation and reconciliation.
+- Data integrity and relational database controls.
+- Scientific and operational quality control principles.
+- Risk-based decision support and continuous improvement.
 - Documented assumptions and methodological limitations.
+- Version control and technical documentation.
 - Appropriate interpretation of analytical findings.
-- Clear presentation of complex scientific information.
+- Clear presentation of complex scientific and business information.
 
 ## Connect
 
@@ -100,4 +152,4 @@ Across Wolf Analytics projects, particular emphasis is placed on:
 
 ---
 
-*Wolf Analytics is an independent scientific computing portfolio. Demonstration projects use synthetic data and contain no client, employer, proprietary, confidential, patient, or unpublished experimental data. Educational computational demonstrations are not represented as clinically or GMP-validated analytical methods.*
+*Wolf Analytics is an independent scientific and business data analytics initiative. Demonstration projects use synthetic (mock) data and contain no client, employer, proprietary, confidential, patient, or unpublished experimental data. Computational demonstrations are not represented as clinically validated, GMP-validated, or production-qualified analytical systems.*
